@@ -23,6 +23,28 @@ If you need any help, you can reach out to me. I'll be happy to help you regardi
 
 ---
 
+### 🚀 Projects I've Built & Managed
+
+Here are some of the complete systems I have developed and manage:
+
+**🫁 PulmoCare — Healthcare Website**
+A complete healthcare website for a pulmonologist (Dr. Nabila Zaheer) in Rawalpindi & Islamabad.
+- 🌐 Live: [pulmocare.org](https://pulmocare.org/)
+- 🔐 Demo (login): [demo.pulmocare.org](https://demo.pulmocare.org/login)
+- 💬 *Want a similar demo or website? Message me!*
+
+**📦 Turbo Courier Service — Complete Courier System**
+A full courier management system with booking, tracking, and delivery management.
+- 🌐 Live: [courier.turbocourierservice.com](https://courier.turbocourierservice.com/)
+
+**🏨 CBPOS — Complete Hotel & Restaurant POS**
+A complete Point of Sale system for hotels/restaurants — kitchen orders, table management, and more.
+- 🌐 Live: [cbpos.org/cbpos/login](https://cbpos.org/cbpos/login)
+
+> 💡 **Interested in any of these systems?** Feel free to message me — I can build a custom solution for you.
+
+---
+
 ### 💼 Experience
 
 **Freelance — PHP Web Developer** *(Jan 2018 – Present)*
@@ -39,15 +61,6 @@ If you need any help, you can reach out to me. I'll be happy to help you regardi
 
 **Government of Punjab — Primary School Teacher** *(Jan 2015 – Present)*
 - Also serving as a Primary School Teacher in the School Education Department.
-
----
-
-### 🌐 Current Project
-
-I manage and maintain **[PulmoCare](https://pulmocare.org/)** — a healthcare website dedicated to respiratory and lung health, featuring expert pulmonology care by **Dr. Nabila Zaheer** in Rawalpindi & Islamabad.
-
-- 🫁 Website: [PulmoCare.org](https://pulmocare.org/)
-- 🩺 Specialties: Asthma, COPD, Lung Infections, Sleep Apnea, Bronchoscopy
 
 ---
 
@@ -79,7 +92,7 @@ I manage and maintain **[PulmoCare](https://pulmocare.org/)** — a healthcare w
 ### 🔗 Connect With Me
 
 - 💼 LinkedIn: **[Hamza Zafeer](https://www.linkedin.com/in/hamzazafeer/)**
-- 🌍 Website: **[https://pulmocare.org/](https://pulmocare.org/)**
+- 🌍 Portfolio Website: **[pulmocare.org](https://pulmocare.org/)**
 - 📧 Email: **hamzazafeer@gmail.com**
 - 📱 Phone: +92 321 6059571
 
